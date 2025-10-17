@@ -1,0 +1,3 @@
+Nombre total de jeux:11493
+Nombre de plateformes:31
+Nombre de genres:12
